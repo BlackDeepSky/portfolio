@@ -48,6 +48,16 @@
         { href: 'https://github.com/BlackDeepSky/analytics_projects', label: 'GitHub →' },
         { href: 'https://redash.public.karpov.courses/dashboards/9038-gross-profit', label: 'Dashboard →' }
       ]
+    },
+    {
+      id: 3,
+      title: { ru: 'Mars Protocol', en: 'Mars Protocol' },
+      desc: { ru: 'Браузерная карточная экономическая стратегия о колонии на Марсе: производственные цепочки, карты зданий, сектора, ровер и рынок. Публичная бета, PWA — ставится на телефон, прогресс хранится на сервере.', en: 'Browser-based card economy strategy about a Mars colony: production chains, building cards, sectors, rover logistics and a market. Public beta, installable PWA; progress is stored server-side.' },
+      tags: ['React Native Web', 'TypeScript', 'Fastify', 'PostgreSQL', 'PWA'],
+      links: [
+        { href: 'https://game.blackdeepsky.by/about.html', label: 'About →' },
+        { href: 'https://game.blackdeepsky.by/', label: 'Play →' }
+      ]
     }
   ];
 
